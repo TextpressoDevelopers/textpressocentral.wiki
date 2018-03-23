@@ -1,0 +1,1 @@
+Set up a cronjob task to execute the script ``dump.com`` in tpctools-pgdumps project.
