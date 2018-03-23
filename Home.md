@@ -3,19 +3,20 @@ Welcome to Textpressocentral wiki for developers! Here you will find useful info
 ## Howto pages
 ### Textpressocentral
 [Installing Textpressocentral from the source code](install)
-[Configuring Postfix to use Gmail as relay host](postfix configuration to use gmail as relay host)
 
-[Textpressocentral Docker images](docker images)
+[Configuring Postfix to use Gmail as relay host](postfix_configuration)
+
+[Textpressocentral Docker images](docker_images)
 
 [configuring lighttpd to run tpc](lighttpd)
 ### Utility tools
 
-[Converting ppm images to jpg](ppm to jpg conversion)
+[Converting ppm images to jpg](ppm_to_jpg_conversion)
 
-[Set up cron job for user uploads conversion and indexing](user uploads)
+[Set up cron job for user uploads conversion and indexing](user_uploads)
 
-[Unpublished pipeline](unpublished pipeline)
+[Unpublished pipeline](unpublished_pipeline)
 
-[Periodical database backups](database backups)
+[Periodical database backups](database_backups)
 
-[Textpresso Central main pipeline](tpc main pipeline)
+[Textpresso Central main pipeline](tpc_main_pipeline)
