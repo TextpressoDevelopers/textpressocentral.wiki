@@ -3,7 +3,6 @@ Welcome to Textpressocentral wiki for developers! Here you will find useful info
 ## Howto pages
 ### Textpressocentral
 [Installing Textpressocentral from the source code](install)
-
 [Configuring Postfix to use Gmail as relay host](postfix configuration to use gmail as relay host)
 
 [Textpressocentral Docker images](docker images)
