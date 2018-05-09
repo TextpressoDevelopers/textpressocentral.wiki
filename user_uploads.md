@@ -1,5 +1,5 @@
 # Processing user uploads
-Use the script ``run_useruploads_pipeline_incremental.sh`` in the [tpctools](http://tpc.textpresso.org:5445/textpresso/tpctools) project to periodically check for new user uploads, and to convert and index them into textpressocentral system.
+Use the script ``run_useruploads_pipeline_incremental.sh`` in the [tpctools](https://github.com/TextpressoDevelopers/tpctools) project to periodically check for new user uploads, and to convert and index them into textpressocentral system.
 
 ## Logging
 Use the ``logger`` Unix program to append the output of the user upload pipeline script to /var/log/messages.
